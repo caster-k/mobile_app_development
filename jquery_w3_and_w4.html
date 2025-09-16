@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jquery</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // event handling when we click on button
+        $("#hide").click(function () { //on click to hide the paragraph
+          $("p").hide();
+        });
+
+        $("#show").click(function () { //on click to show the paragraph
+          $("p").show();
+        });
+
+        $("#toggle").click(function () { //on click to toggle the paragraph
+          $("p").toggle();
+        });
+
+        $("#fadeToggle").click(function () { //on click to fade toggle the div1
+          $("#div1").fadeToggle(1500);
+        });
+
+      });
+    </script>
+  </head>
+
+  <body>
+
+    <p>Hide and show button</p>
+    <button id="show">Show</button>
+    <button id="hide">Hide</button>
+    <button id="toggle">Toggle hide and show</button>
+    <button id ="fadeToggle">Fade Toggle</button>
+    <br><br>
+
+    <div id="div1" style="width:80px;height:80px;display:none;background-color:red;"></div><br>
+
+    </div>
+  </body>
+</html>
